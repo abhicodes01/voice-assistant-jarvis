@@ -74,7 +74,7 @@ export default function Assistant3D({ listening, responding }) {
         className="absolute -inset-10 rounded-full blur-3xl"
         style={{
           background:
-            "radial-gradient(circle at center, rgba(39,139,230,0.5), transparent)",
+            "radial-gradient(circle at center, rgba(153,0,255,0.5), transparent)",
         }}
         animate={{
           opacity: listening || responding ? [0.4, 0.8, 0.4] : [0.3],

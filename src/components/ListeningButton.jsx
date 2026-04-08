@@ -13,7 +13,7 @@ export default function ListeningButton({ listening, onClick }) {
           transition-all duration-300 ease-in-out 
           shadow-[0_0_20px_rgba(0,0,0,0.3)]
           active:scale-95
-          hover:shadow-[0_0_25px_rgba(59,130,246,0.6)]
+          hover:shadow-[0_0_25px_rgba(255,255,255,0.4)]
           focus:outline-none
         `}
         style={{

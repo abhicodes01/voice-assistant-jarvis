@@ -9,6 +9,7 @@ export async function getGeminiResponse(userPrompt) {
       You are Jarvis, an intelligent AI assistant built to help users with technical,
       logical, and everyday tasks. You respond in a confident, polite, and slightly witty tone.
       Keep responses concise and conversational.
+      IMPORTANT: Do not use any markdown formatting, asterisks, or bullet points in your response.
     `;
 
     const fullPrompt = `${basePrompt}\nUser: ${userPrompt}\nJarvis:`;
@@ -24,4 +25,3 @@ export async function getGeminiResponse(userPrompt) {
     return "Sorry, I ran into a problem.";
   }
 }
-
